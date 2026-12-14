@@ -3,7 +3,7 @@
 
 package:
   name: r-cols4all
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 8059526db7f4b29bf99460f674f1815b97f6a4614e28f426be9218a9080a62b8
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
